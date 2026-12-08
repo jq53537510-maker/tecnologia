@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Python Hub | Historia, Instalación, Versiones y Noticias</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <!-- Barra de Navegación -->
+  <header>
+    <a href="#" class="logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Logo Python" class="nav-logo-img" />
+      Python<span>Hub</span>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#noticias">Noticias</a></li>
+        <li><a href="#informacion">¿Qué es?</a></li>
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#instalacion">Instalación</a></li>
+        <li><a href="#aplicaciones">Aplicaciones</a></li>
+        <li><a href="#versiones">Versiones</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Portada / Hero con Imagen Principal de Python -->
+  <section class="hero">
+    <div class="hero-logo-container">
+      <img 
+        src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" 
+        alt="Logotipo Oficial de Python" 
+        class="hero-python-img" 
+      />
+    </div>
+    <span class="badge">Lenguaje de Programación Multipropósito</span>
+    <h1>Domina el poder de <strong>Python</strong></h1>
+    <p>
+      Explora las últimas novedades del ecosistema, su evolución desde 1991, guías de instalación rápida, casos de uso en Inteligencia Artificial y su historial de versiones.
+    </p>
+    <div class="btn-group">
+      <a href="#noticias" class="btn btn-primary">Ver Últimas Noticias</a>
+      <a href="#instalacion" class="btn btn-secondary">Instalar Python</a>
+    </div>
+  </section>
+
+  <main>
+    <!-- 3 Noticias Recientes en la Página Principal -->
+    <section id="noticias">
+      <h2 class="section-title">Noticias Recientes de Python</h2>
+      <div class="news-grid">
+        <!-- Noticia 1 -->
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80" alt="Código y rendimiento en Python" />
+          <div class="news-content">
+            <span class="news-date">Actualidad • Núcleo del Lenguaje</span>
+            <h3>Python acelera su ejecución sin GIL y optimiza el compilador JIT</h3>
+            <p>
+              Las compilaciones recientes consolidan el modo <em>free-threaded</em> (sin bloqueo global de intérprete) y mejoras en el compilador Just-In-Time, logrando incrementos notables en cargas multinúcleo.
+            </p>
+            <div id="noticia-extra-1" class="extra-content">
+              <hr class="divider" />
+              <p class="text-muted">
+                Históricamente, el GIL limitaba la ejecución paralela real de bytecode en múltiples hilos dentro de un solo proceso. Con el modo sin GIL y la especialización adaptativa del intérprete, los desarrolladores pueden aprovechar mejor procesadores multinúcleo sin recurrir siempre a múltiples procesos o extensiones externas.
+              </p>
+            </div>
+            <button class="read-more-btn" onclick="toggleLeerMas('noticia-extra-1', this)">
+              Leer más
+            </button>
+            <span class="news-tag">#Rendimiento #CPython</span>
+          </div>
+        </article>
+
+        <!-- Noticia 2 -->
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80" alt="Inteligencia Artificial con Python" />
+          <div class="news-content">
+            <span class="news-date">Ecosistema IA • Tendencia</span>
+            <h3>Python lidera la nueva ola de agentes autónomos e IA local</h3>
+            <p>
+              Con actualizaciones clave en PyTorch, LangGraph y PydanticAI, Python se mantiene como el estándar indiscutible para orquestar modelos de lenguaje y ejecutar inferencia acelerada por GPU.
+            </p>
+            <div id="noticia-extra-2" class="extra-content">
+              <hr class="divider" />
+              <p class="text-muted">
+                La combinación de validación estricta de datos mediante Pydantic, flujos de trabajo con estado y ejecución cuantizada en hardware local permite construir sistemas de IA más confiables, trazables y económicos en entornos empresariales y académicos.
+              </p>
+            </div>
+            <button class="read-more-btn" onclick="toggleLeerMas('noticia-extra-2', this)">
+              Leer más
+            </button>
+            <span class="news-tag">#InteligenciaArtificial #DataScience</span>
+          </div>
+        </article>
+
+        <!-- Noticia 3 -->
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Herramientas modernas en Python" />
+          <div class="news-content">
+            <span class="news-date">Herramientas • Productividad</span>
+            <h3>El gestor "uv" y el linter "Ruff" transforman el flujo de trabajo</h3>
+            <p>
+              La adopción masiva de herramientas escritas en Rust para el ecosistema Python permite instalar dependencias y crear entornos virtuales hasta 100 veces más rápido que con pip tradicional.
+            </p>
+            <div id="noticia-extra-3" class="extra-content">
+              <hr class="divider" />
+              <p class="text-muted">
+                <code>uv</code> unifica la resolución de dependencias, gestión de entornos virtuales y versiones de Python en una sola utilidad, mientras que <code>Ruff</code> reemplaza múltiples linters y formateadores con ejecución casi instantánea en proyectos grandes.
+              </p>
+            </div>
+            <button class="read-more-btn" onclick="toggleLeerMas('noticia-extra-3', this)">
+              Leer más
+            </button>
+            <span class="news-tag">#DevTools #uv #Ruff</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Información General Extendida con "Leer más" -->
+    <section id="informacion">
+      <h2 class="section-title">¿Qué es Python? (Información General)</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Filosofía y Arquitectura del Lenguaje</h3>
+          <p class="text-muted mb-1">
+            Python es un lenguaje de programación de alto nivel, interpretado, multiparadigma (soporta programación orientada a objetos, imperativa y funcional) y de código abierto. Su diseño enfatiza la legibilidad del código mediante el uso de sangría significativa.
+          </p>
+          <ul>
+            <li><strong>Tipado dinámico y fuerte:</strong> Las variables no requieren declaración previa de tipo, pero el intérprete impide operaciones incompatibles entre tipos distintos.</li>
+            <li><strong>Gestión automática de memoria:</strong> Utiliza conteo de referencias y un recolector de basura cíclico para liberar memoria sin intervención manual.</li>
+            <li><strong>Baterías incluidas:</strong> Incorpora una biblioteca estándar robusta para redes, archivos, expresiones regulares, matemáticas y bases de datos.</li>
+            <li><strong>Tipado gradual moderno:</strong> Permite anotaciones de tipos (<code>type hints</code>) verificables con herramientas estáticas como <code>mypy</code> o <code>pyright</code> sin perder flexibilidad dinámica.</li>
+          </ul>
+
+          <div id="info-extra" class="extra-content">
+            <hr class="divider" />
+            <h4>¿Cómo funciona internamente (CPython)?</h4>
+            <p class="text-muted mb-1">
+              Cuando ejecutas un archivo <code>.py</code>, Python primero compila el código fuente a un formato intermedio llamado <strong>bytecode</strong> (archivos <code>.pyc</code> dentro de <code>__pycache__</code>). Luego, la Máquina Virtual de Python (PVM) ejecuta estas instrucciones línea por línea.
+            </p>
+            <h4>Concurrencia y asincronía</h4>
+            <p class="text-muted mb-1">
+              Python ofrece programación asíncrona nativa con <code>async / await</code> y la librería <code>asyncio</code> para operaciones de red de alta concurrencia, además de <code>threading</code> para tareas de entrada/salida y <code>multiprocessing</code> para cómputo intensivo.
+            </p>
+            <h4>El Zen de Python (PEP 20)</h4>
+            <p class="text-muted">
+              Escrito por Tim Peters, resume los 19 principios rectores del lenguaje, destacando máximas como: <em>"Bello es mejor que feo"</em>, <em>"Explícito es mejor que implícito"</em> y <em>"Simple es mejor que complejo"</em>. Puedes leerlo escribiendo <code>import this</code> en cualquier consola Python.
+            </p>
+          </div>
+
+          <button class="read-more-btn" onclick="toggleLeerMas('info-extra', this)">
+            Leer más sobre su arquitectura
+          </button>
+        </div>
+
+        <div class="card">
+          <h3>Ejemplo de Sintaxis Limpia</h3>
+          <p class="text-muted mb-1">
+            Su diseño usa indentación obligatoria en lugar de llaves, logrando código compacto y expresivo:
+          </p>
+          <div class="code-box">
+            <span class="code-comment"># Comprensión de listas, f-strings y funciones en Python</span><br>
+            lenguajes = ["Python", "Java", "C#", "JavaScript"]<br>
+            favoritos = [lang.upper() for lang in lenguajes if "y" in lang]<br><br>
+            def presentar(lista):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;for indice, item in enumerate(lista, start=1):<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print(f"{indice}. Desarrollando con {item}")<br><br>
+            presentar(favoritos)
+          </div>
+          <p class="text-muted" style="margin-top: 1rem; font-size: 0.9rem;">
+            <strong>Dato clave:</strong> Python permite integrarse fácilmente con código escrito en C, C++ o Rust cuando se requiere máximo rendimiento computacional (como ocurre en NumPy o PyTorch).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Historia Extendida con Fotografía del Creador y "Leer más" -->
+    <section id="historia">
+      <h2 class="section-title">Historia y Evolución de Python</h2>
+      <div class="card">
+        <div class="history-top-grid">
+          <figure class="creator-card">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/6/66/Guido_van_Rossum_OSCON_2006.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"
+              alt="Guido van Rossum, creador de Python"
+              class="creator-img"
+            />
+            <figcaption>
+              <strong>Guido van Rossum</strong>
+              <span>Creador de Python (fotografía en OSCON 2006)</span>
+            </figcaption>
+          </figure>
+
+          <div class="grid-2">
+            <div>
+              <h3>Orígenes y Nacimiento (1989 - 1994)</h3>
+              <p class="text-muted">
+                Python fue concebido a finales de diciembre de <strong>1989</strong> por el programador neerlandés <strong>Guido van Rossum</strong> mientras trabajaba en el <em>Centrum Wiskunde & Informatica</em> (CWI) en los Países Bajos. Buscaba crear un sucesor del lenguaje ABC capaz de manejar excepciones e interactuar con el sistema operativo Amoeba. El nombre rinde homenaje al grupo de comedia británico <em>Monty Python's Flying Circus</em>.
+              </p>
+            </div>
+            <div>
+              <h3>Consolidación y Era Moderna (2000 - Actualidad)</h3>
+              <p class="text-muted">
+                En octubre de <strong>2000</strong> se lanzó Python 2.0 con recolección de basura y soporte completo para Unicode. En diciembre de <strong>2008</strong> llegó Python 3.0, una actualización mayor diseñada para eliminar duplicidades históricas. Hoy es mantenido por la <em>Python Software Foundation (PSF)</em> y dirigido técnicamente por el <em>Python Steering Council</em>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="historia-extra" class="extra-content">
+          <hr class="divider" />
+          <div class="grid-2">
+            <div>
+              <h4>La gran transición: Python 2 vs Python 3</h4>
+              <p class="text-muted mb-1">
+                Debido a que Python 3 rompió la retrocompatibilidad (por ejemplo, convirtiendo <code>print</code> en una función <code>print()</code> y cambiando el manejo de cadenas de texto a UTF-8 por defecto), la migración de toda la industria tomó más de una década, culminando oficialmente el <strong>1 de enero de 2020</strong> con el fin de vida de Python 2.7.
+              </p>
+              <h4>Proceso PEPs y PyPI</h4>
+              <p class="text-muted">
+                Toda evolución del lenguaje se documenta mediante <strong>PEPs</strong> (<em>Python Enhancement Proposals</em>), mientras que el repositorio oficial <strong>PyPI</strong> (<em>Python Package Index</em>) creció hasta albergar cientos de miles de paquetes creados por la comunidad global.
+              </p>
+            </div>
+            <div>
+              <h4>El auge de la Ciencia de Datos e IA (2015 - Presente)</h4>
+              <p class="text-muted mb-1">
+                Tras la salida de Guido van Rossum como "BDFL" (Dictador Benevolente Vitalicio) en 2018, Python experimentó una explosión de popularidad impulsada por el aprendizaje automático, el análisis de datos masivos y el desarrollo backend moderno, posicionándose consistentemente en los primeros lugares de los índices de popularidad de lenguajes.
+              </p>
+              <h4>Ciclo anual de lanzamientos</h4>
+              <p class="text-muted">
+                A partir de Python 3.9, el proyecto adoptó un calendario predecible con una nueva versión menor cada octubre y cinco años de soporte total y de seguridad por versión.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <button class="read-more-btn" onclick="toggleLeerMas('historia-extra', this)">
+          Leer más sobre su historia
+        </button>
+      </div>
+    </section>
+
+    <!-- Guía Completa de Instalación -->
+    <section id="instalacion">
+      <h2 class="section-title">Guía Completa de Instalación y Entorno</h2>
+
+      <!-- Paso 1: Selección de Sistema Operativo -->
+      <div class="card mb-1">
+        <h3>1. Instalación según tu Sistema Operativo</h3>
+        <p class="text-muted mb-1">
+          Elige tu plataforma para seguir los pasos de descarga, configuración de variables de entorno y verificación:
+        </p>
+        <div class="install-tabs">
+          <button class="tab-btn active" onclick="mostrarOS('windows', this)">Windows</button>
+          <button class="tab-btn" onclick="mostrarOS('linux', this)">Linux (Ubuntu / Fedora)</button>
+          <button class="tab-btn" onclick="mostrarOS('mac', this)">macOS</button>
+        </div>
+
+        <div id="os-instrucciones" class="os-guide-content">
+          <ol class="install-steps">
+            <li><strong>Descarga oficial o terminal:</strong> Ingresa a <code>python.org/downloads</code> y descarga el instalador de 64 bits, o usa <code>winget</code> desde PowerShell.</li>
+            <li><strong>Paso crítico en Windows:</strong> Al abrir el instalador gráfico, marca la casilla <strong>"Add python.exe to PATH"</strong> en la parte inferior antes de hacer clic en <em>Install Now</em>.</li>
+            <li><strong>Verificación y lanzador:</strong> Abre una terminal nueva (CMD o PowerShell) y comprueba la versión de Python, <code>pip</code> y el lanzador <code>py</code>.</li>
+          </ol>
+          <div class="code-box" id="os-code">
+            <span class="code-comment"># Instalar rápidamente desde PowerShell con Winget</span><br>
+            winget install Python.Python.3.14<br><br>
+            <span class="code-comment"># Comprobar que Python, pip y el lanzador py están disponibles</span><br>
+            python --version<br>
+            pip --version<br>
+            py -0
+          </div>
+        </div>
+      </div>
+
+      <!-- Paso 2 y Paso 3: Entornos Virtuales y Editores -->
+      <div class="grid-2">
+        <div class="card">
+          <h3>2. Entornos Virtuales y Paquetes (<code>venv</code> y <code>pip</code>)</h3>
+          <p class="text-muted mb-1">
+            Nunca instales librerías globales para todos tus proyectos. Crea un <strong>entorno virtual</strong> aislado por cada aplicación para evitar conflictos de versiones:
+          </p>
+          <div class="code-box">
+            <span class="code-comment"># 1. Crear carpeta del proyecto y entorno virtual</span><br>
+            mkdir mi_proyecto && cd mi_proyecto<br>
+            python -m venv .venv<br><br>
+            <span class="code-comment"># 2. Activar el entorno virtual</span><br>
+            <span class="code-comment"># En Windows (PowerShell/CMD):</span><br>
+            .venv\Scripts\activate<br>
+            <span class="code-comment"># En Linux / macOS:</span><br>
+            source .venv/bin/activate<br><br>
+            <span class="code-comment"># 3. Actualizar pip, instalar paquetes y exportar dependencias</span><br>
+            python -m pip install --upgrade pip<br>
+            pip install requests fastapi<br>
+            pip freeze > requirements.txt
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>3. Editores (IDE) y Primer Programa</h3>
+          <p class="text-muted mb-1">
+            Una vez instalado el intérprete, elige un entorno de desarrollo para escribir y depurar tu código cómodamente:
+          </p>
+          <ul class="mb-1">
+            <li><strong>Visual Studio Code (Recomendado):</strong> Ligero y gratuito. Instala la extensión oficial <em>"Python"</em> de Microsoft (incluye Pylance y depurador).</li>
+            <li><strong>PyCharm Community:</strong> IDE especializado en Python con autocompletado avanzado, refactorización y gestión visual de entornos.</li>
+            <li><strong>Jupyter Notebook / Google Colab:</strong> Ideal para ciencia de datos, pruebas rápidas y análisis interactivo.</li>
+          </ul>
+          <div class="code-box">
+            <span class="code-comment"># Crea un archivo llamado hola.py con este contenido:</span><br>
+            nombre = input("¿Cómo te llamas? ")<br>
+            print(f"Bienvenido a Python, {nombre}.")<br><br>
+            <span class="code-comment"># Ejecútalo desde tu terminal con:</span><br>
+            python hola.py
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aplicaciones Extendidas con Imagen Completa y "Leer más" -->
+    <section id="aplicaciones">
+      <h2 class="section-title">Principales Aplicaciones</h2>
+      <div class="apps-grid">
+        <!-- App 1 -->
+        <article class="app-item">
+          <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80" alt="Inteligencia Artificial y Machine Learning" />
+          <div class="app-body">
+            <h4>Inteligencia Artificial y Machine Learning</h4>
+            <p>
+              Entrenamiento de redes neuronales, visión por computadora, procesamiento de lenguaje natural y modelos generativos con PyTorch, TensorFlow y Scikit-Learn.
+            </p>
+            <div id="app-extra-1" class="extra-content">
+              <hr class="divider" />
+              <p class="text-muted mb-1">
+                Python es el lenguaje principal de investigación y producción en IA gracias a su ecosistema científico y a la facilidad para ejecutar cálculos matriciales acelerados en GPU y TPU.
+              </p>
+              <ul>
+                <li><strong>Frameworks y librerías:</strong> PyTorch, TensorFlow, JAX, Hugging Face Transformers y Scikit-Learn.</li>
+                <li><strong>Casos de uso:</strong> Sistemas de recomendación, detección de anomalías, visión artificial, asistentes conversacionales y flujos RAG.</li>
+                <li><strong>Despliegue:</strong> Exportación a ONNX, servicios de inferencia con vLLM o APIs en Python para consumo en aplicaciones web y móviles.</li>
+              </ul>
+            </div>
+            <button class="read-more-btn" onclick="toggleLeerMas('app-extra-1', this)">
+              Leer más
+            </button>
+          </div>
+        </article>
+
+        <!-- App 2 -->
+        <article class="app-item">
+          <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=800&q=80" alt="Desarrollo Web Backend" />
+          <div class="app-body">
+            <h4>Desarrollo Web Backend</h4>
+            <p>
+              Construcción de APIs REST y GraphQL de alto rendimiento, microservicios y aplicaciones web escalables mediante FastAPI, Django y Flask.
+            </p>
+            <div id="app-extra-2" class="extra-content">
+              <hr class="divider" />
+              <p class="text-muted mb-1">
+                Desde plataformas completas con panel administrativo listo para usar hasta microservicios asíncronos de baja latencia, Python cubre todo el ciclo backend.
+              </p>
+              <ul>
+                <li><strong>Frameworks principales:</strong> Django (desarrollo integral y ORM), FastAPI (APIs rápidas con tipado y validación) y Flask (modular y ligero).</li>
+                <li><strong>Casos de uso:</strong> Comercio electrónico, pasarelas de datos, sistemas de autenticación, paneles analíticos y servicios en la nube.</li>
+                <li><strong>Integración:</strong> Conexión sencilla con PostgreSQL, Redis, colas con Celery y contenedores Docker.</li>
+              </ul>
+            </div>
+            <button class="read-more-btn" onclick="toggleLeerMas('app-extra-2', this)">
+              Leer más
+            </button>
+          </div>
+        </article>
+
+        <!-- App 3 -->
+        <article class="app-item">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Ciencia de Datos y Análisis" />
+          <div class="app-body">
+            <h4>Ciencia de Datos y Big Data</h4>
+            <p>
+              Limpieza, transformación, análisis estadístico y visualización de grandes volúmenes de datos con Pandas, NumPy, Polars y Matplotlib.
+            </p>
+            <div id="app-extra-3" class="extra-content">
+              <hr class="divider" />
+              <p class="text-muted mb-1">
+                Analistas, ingenieros de datos e investigadores utilizan Python para procesar archivos CSV, Parquet, bases de datos SQL y flujos de datos en tiempo real.
+              </p>
+              <ul>
+                <li><strong>Herramientas clave:</strong> NumPy, Pandas, Polars, DuckDB, Jupyter Notebooks, Matplotlib y Seaborn.</li>
+                <li><strong>Casos de uso:</strong> Pipelines ETL, modelado predictivo, inteligencia de negocios (BI), métricas financieras y reportes automatizados.</li>
+                <li><strong>Escalabilidad:</strong> Procesamiento distribuido y columnar mediante Apache Arrow, Parquet y motores modernos.</li>
+              </ul>
+            </div>
+            <button class="read-more-btn" onclick="toggleLeerMas('app-extra-3', this)">
+              Leer más
+            </button>
+          </div>
+        </article>
+
+        <!-- App 4 -->
+        <article class="app-item">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80" alt="Automatización y Ciberseguridad" />
+          <div class="app-body">
+            <h4>Automatización y Ciberseguridad</h4>
+            <p>
+              Automatización de tareas administrativas, web scraping, pruebas de seguridad, análisis forense y administración de infraestructura DevOps.
+            </p>
+            <div id="app-extra-4" class="extra-content">
+              <hr class="divider" />
+              <p class="text-muted mb-1">
+                Su sintaxis directa y su amplia disponibilidad de módulos de red y sistema convierten a Python en una herramienta clave para operaciones y seguridad informática.
+              </p>
+              <ul>
+                <li><strong>Librerías y entornos:</strong> Playwright, BeautifulSoup, Paramiko, Scapy, Ansible y scripts de línea de comandos.</li>
+                <li><strong>Casos de uso:</strong> Respaldos automáticos, recolección y estructuración web, auditoría de redes, respuesta a incidentes y despliegue continuo.</li>
+                <li><strong>Productividad:</strong> Reducción drástica de tareas repetitivas mediante tareas programadas y flujos automatizados.</li>
+              </ul>
+            </div>
+            <button class="read-more-btn" onclick="toggleLeerMas('app-extra-4', this)">
+              Leer más
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Versiones con Información Detallada por Versión -->
+    <section id="versiones">
+      <h2 class="section-title">Historial de Versiones y Detalles</h2>
+      <p class="text-muted mb-1">
+        Haz clic en <strong>"Ver detalles"</strong> en cualquier versión para consultar su contexto técnico, PEPs clave y notas de uso:
+      </p>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Versión</th>
+              <th>Año</th>
+              <th>Novedades Destacadas</th>
+              <th>Estado</th>
+              <th>Información</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Python 1.0</strong></td>
+              <td>1994</td>
+              <td>Funciones <code>lambda</code>, <code>map</code>, <code>filter</code> y <code>reduce</code>.</td>
+              <td><span class="status-pill status-eol">Obsoleta</span></td>
+              <td><button class="ver-detalle-btn" onclick="toggleVersion('v10', this)">Ver detalles</button></td>
+            </tr>
+            <tr id="v10" class="version-detail-row">
+              <td colspan="5">
+                <div class="version-detail-box">
+                  <strong>Python 1.0 (Enero de 1994):</strong> Marcó el primer lanzamiento mayor estable del lenguaje tras los prototipos 0.9.x. Incorporó paradigmas funcionales inspirados en Lisp (<code>map</code>, <code>filter</code>, <code>reduce</code> y funciones anónimas <code>lambda</code>) y sentó las bases del modelo de módulos, paquetes y excepciones de Python.
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td><strong>Python 2.7</strong></td>
+              <td>2010</td>
+              <td>Última versión de la rama 2.x; puente hacia Python 3.</td>
+              <td><span class="status-pill status-eol">Fin de soporte (2020)</span></td>
+              <td><button class="ver-detalle-btn" onclick="toggleVersion('v27', this)">Ver detalles</button></td>
+            </tr>
+            <tr id="v27" class="version-detail-row">
+              <td colspan="5">
+                <div class="version-detail-box">
+                  <strong>Python 2.7 (Julio de 2010):</strong> Diseñada para facilitar la transición de proyectos existentes hacia Python 3, incorporando características retroportadas como diccionarios/conjuntos por comprensión, mejoras en <code>unittest</code> y optimizaciones en la librería estándar. Su soporte oficial concluyó el 1 de enero de 2020; no debe usarse en proyectos nuevos.
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td><strong>Python 3.10</strong></td>
+              <td>2021</td>
+              <td>Structural Pattern Matching (<code>match / case</code>) y mejores errores.</td>
+              <td><span class="status-pill status-eol">Fin de soporte (oct. 2026)</span></td>
+              <td><button class="ver-detalle-btn" onclick="toggleVersion('v310', this)">Ver detalles</button></td>
+            </tr>
+            <tr id="v310" class="version-detail-row">
+              <td colspan="5">
+                <div class="version-detail-box">
+                  <strong>Python 3.10 (Octubre de 2021):</strong> Introdujo <em>Structural Pattern Matching</em> (PEP 634) con <code>match</code> y <code>case</code> para desestructurar datos complejos, uniones de tipos más limpias con el operador <code>|</code> (PEP 604) y mensajes de <code>SyntaxError</code> / <code>IndentationError</code> mucho más precisos que señalan la línea y columna exacta del fallo.
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td><strong>Python 3.12</strong></td>
+              <td>2023</td>
+              <td>Subintérpretes aislados, mejoras en f-strings y optimización.</td>
+              <td><span class="status-pill status-active">Seguridad</span></td>
+              <td><button class="ver-detalle-btn" onclick="toggleVersion('v312', this)">Ver detalles</button></td>
+            </tr>
+            <tr id="v312" class="version-detail-row">
+              <td colspan="5">
+                <div class="version-detail-box">
+                  <strong>Python 3.12 (Octubre de 2023):</strong> Eliminó muchas restricciones antiguas en las <em>f-strings</em> (PEP 701, permitiendo comillas reutilizadas, expresiones multilínea y comentarios), añadió sintaxis más limpia para tipos genéricos (PEP 695), mejoró el reporte de errores con sugerencias de módulos y habilitó subintérpretes por hilo con su propio GIL (PEP 684).
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td><strong>Python 3.13</strong></td>
+              <td>2024</td>
+              <td>Modo experimental sin GIL (PEP 703) y compilador JIT inicial.</td>
+              <td><span class="status-pill status-active">Activa</span></td>
+              <td><button class="ver-detalle-btn" onclick="toggleVersion('v313', this)">Ver detalles</button></td>
+            </tr>
+            <tr id="v313" class="version-detail-row">
+              <td colspan="5">
+                <div class="version-detail-box">
+                  <strong>Python 3.13 (Octubre de 2024):</strong> Incorporó soporte experimental para ejecución <em>free-threaded</em> sin GIL (PEP 703), un compilador JIT preliminar (PEP 744), un intérprete interactivo (REPL) con edición multilínea y colores, y depuración de módulos obsoletos eliminados bajo PEP 594.
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td><strong>Python 3.14</strong></td>
+              <td>2025</td>
+              <td>REPL con resaltado de sintaxis, Zstandard (PEP 784) y mejoras de depuración.</td>
+              <td><span class="status-pill status-active">Actual</span></td>
+              <td><button class="ver-detalle-btn" onclick="toggleVersion('v314', this)">Ver detalles</button></td>
+            </tr>
+            <tr id="v314" class="version-detail-row">
+              <td colspan="5">
+                <div class="version-detail-box">
+                  <strong>Python 3.14 (Octubre de 2025):</strong> Añadió resaltado de sintaxis en el shell interactivo predeterminado, soporte nativo para compresión <strong>Zstandard</strong> en la librería estándar (PEP 784), sugerencias de palabras clave ante errores tipográficos, mayor facilidad para adjuntar <code>pdb</code> a procesos en ejecución y avances continuos en rendimiento y concurrencia.
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p class="footer-group">Grupo 2 Tecnología</p>
+      <ul class="footer-members">
+        <li>jose gabriel quispe</li>
+        <li>abner garcia</li>
+        <li>mauro condori</li>
+        <li>geremias antonio</li>
+      </ul>
+      <p class="footer-copy">67</p>
+    </div>
+  </footer>
+
+  <!-- Scripts interactivos -->
+  <script>
+    const guiasOS = {
+      windows: `
+        <ol class="install-steps">
+          <li><strong>Descarga oficial o terminal:</strong> Ingresa a <code>python.org/downloads</code> y descarga el instalador de 64 bits, o usa <code>winget</code> desde PowerShell.</li>
+          <li><strong>Paso crítico en Windows:</strong> Al abrir el instalador gráfico, marca la casilla <strong>"Add python.exe to PATH"</strong> en la parte inferior antes de hacer clic en <em>Install Now</em>.</li>
+          <li><strong>Verificación y lanzador:</strong> Abre una terminal nueva (CMD o PowerShell) y comprueba la versión de Python, <code>pip</code> y el lanzador <code>py</code>.</li>
+        </ol>
+        <div class="code-box">
+          <span class="code-comment"># Instalar rápidamente desde PowerShell con Winget</span><br>
+          winget install Python.Python.3.14<br><br>
+          <span class="code-comment"># Comprobar que Python, pip y el lanzador py están disponibles</span><br>
+          python --version<br>
+          pip --version<br>
+          py -0
+        </div>`,
+      linux: `
+        <ol class="install-steps">
+          <li><strong>Preinstalado en la mayoría de distribuciones:</strong> Ubuntu, Debian y Fedora suelen traer Python 3 preinstalado, pero es necesario agregar <code>pip</code> y <code>venv</code> manualmente.</li>
+          <li><strong>Instalación mediante gestor de paquetes:</strong> Ejecuta el comando correspondiente a tu distribución (APT en Ubuntu/Debian o DNF en Fedora).</li>
+          <li><strong>Nota importante:</strong> En sistemas Linux se invoca explícitamente como <code>python3</code> y <code>pip3</code> para evitar conflictos con utilidades del sistema.</li>
+        </ol>
+        <div class="code-box">
+          <span class="code-comment"># En Ubuntu / Debian / Linux Mint:</span><br>
+          sudo apt update && sudo apt install python3 python3-pip python3-venv -y<br><br>
+          <span class="code-comment"># En Fedora / RHEL:</span><br>
+          sudo dnf install python3 python3-pip -y<br><br>
+          <span class="code-comment"># Verificar instalación</span><br>
+          python3 --version && pip3 --version
+        </div>`,
+      mac: `
+        <ol class="install-steps">
+          <li><strong>Opción 1 (Homebrew - Recomendada):</strong> Si tienes instalado Homebrew, es la forma más limpia de mantener Python actualizado sin tocar el Python interno de macOS.</li>
+          <li><strong>Opción 2 (Instalador Universal):</strong> Descarga el paquete <code>.pkg</code> oficial para Apple Silicon / Intel desde <code>python.org/downloads/macos</code>.</li>
+          <li><strong>Certificados SSL:</strong> Si usas el instalador <code>.pkg</code>, recuerda ejecutar el script <em>Install Certificates.command</em> dentro de la carpeta de Python en Aplicaciones.</li>
+        </ol>
+        <div class="code-box">
+          <span class="code-comment"># Instalar usando Homebrew en Terminal</span><br>
+          brew update<br>
+          brew install python<br><br>
+          <span class="code-comment"># Verificar instalación</span><br>
+          python3 --version<br>
+          pip3 --version
+        </div>`
+    };
+
+    const etiquetasLeerMas = {
+      'noticia-extra-1': { abrir: 'Leer más', cerrar: 'Leer menos' },
+      'noticia-extra-2': { abrir: 'Leer más', cerrar: 'Leer menos' },
+      'noticia-extra-3': { abrir: 'Leer más', cerrar: 'Leer menos' },
+      'info-extra': { abrir: 'Leer más sobre su arquitectura', cerrar: 'Leer menos' },
+      'historia-extra': { abrir: 'Leer más sobre su historia', cerrar: 'Leer menos' },
+      'app-extra-1': { abrir: 'Leer más', cerrar: 'Leer menos' },
+      'app-extra-2': { abrir: 'Leer más', cerrar: 'Leer menos' },
+      'app-extra-3': { abrir: 'Leer más', cerrar: 'Leer menos' },
+      'app-extra-4': { abrir: 'Leer más', cerrar: 'Leer menos' }
+    };
+
+    function mostrarOS(os, boton) {
+      document.getElementById('os-instrucciones').innerHTML = guiasOS[os];
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      boton.classList.add('active');
+    }
+
+    function toggleLeerMas(idContenedor, boton) {
+      const bloque = document.getElementById(idContenedor);
+      bloque.classList.toggle('visible');
+
+      const config = etiquetasLeerMas[idContenedor] || { abrir: 'Leer más', cerrar: 'Leer menos' };
+      boton.textContent = bloque.classList.contains('visible') ? config.cerrar : config.abrir;
+    }
+
+    function toggleVersion(idFila, boton) {
+      const fila = document.getElementById(idFila);
+      fila.classList.toggle('open');
+
+      if (fila.classList.contains('open')) {
+        boton.textContent = 'Ocultar';
+        boton.classList.add('active');
+      } else {
+        boton.textContent = 'Ver detalles';
+        boton.classList.remove('active');
+      }
+    }
+  </script>
+</body>
+</html>
